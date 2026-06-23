@@ -127,4 +127,4 @@ Confirme que **`venv/`** e **`.env`** NÃO aparecem no repositório (eles estão
 
 ## Autor
 
-Adriano Carvalho — Software Engineering, PIT (Piauí Instituto de Tecnologia)
+Adriano Carvalho — PIT (Piauí Instituto de Tecnologia)
