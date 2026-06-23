@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Categorias{% endblock %}
+
+{% block content %}
+    <div class="top-bar">
+        <h2>Categorias</h2>
+        <a class="btn btn-primary" href="{{ url_for('nova_categoria') }}">+ Nova categoria</a>
+    </div>
+
+    <table class="tabela">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Descrição</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for c in categorias %}
+            <tr>
+                <td>{{ c.nome }}</td>
+                <td>{{ c.descricao or "-" }}</td>
+                <td>
+                    <a href="{{ url_for('excluir_categoria', categoria_id=c.id) }}"
+                       onclick="return confirm('Excluir esta categoria? Os livros vinculados também serão afetados.')">
+                       Excluir
+                    </a>
+                </td>
+            </tr>
+            {% else %}
+            <tr><td colspan="3">Nenhuma categoria cadastrada ainda.</td></tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

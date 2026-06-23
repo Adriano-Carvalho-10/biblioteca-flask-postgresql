@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Nova categoria{% endblock %}
+
+{% block content %}
+    <h2>Cadastrar nova categoria</h2>
+
+    <form method="POST" class="form">
+        <label class="form-label">Nome</label><br>
+        <input type="text" name="nome" maxlength="80" required><br>
+
+        <label class="form-label">Descrição</label><br>
+        <input type="text" name="descricao" maxlength="255"><br><br>
+
+        <button type="submit" class="btn btn-primary">Salvar</button>
+        <a href="{{ url_for('categorias') }}" class="btn btn-secondary">Cancelar</a>
+    </form>
+{% endblock %}
