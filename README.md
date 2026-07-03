@@ -131,4 +131,7 @@ Confirme que **`venv/`** e **`.env`** NÃO aparecem no repositório (eles estão
  
 ## Autores
  
-Adriano Carvalho-  PIT (Piauí Instituto de Tecnologia)
+Adriano Carvalho
+Eduardo Alves 
+José Carlos
+ - PIT (Piauí Instituto de Tecnologia)
